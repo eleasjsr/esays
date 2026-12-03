@@ -1,0 +1,35 @@
+==============================================================
+Easy School Sys - XAMPP (PC/Laptop) Installation Guide
+==============================================================
+
+1. Download & Install XAMPP:
+   - Install XAMPP (PHP 7.4 or 8.x + MySQL/MariaDB) on your PC.
+   - Open XAMPP Control Panel and click "Start" on both:
+       * Apache
+       * MySQL
+
+2. Extract Project Files:
+   - Copy "easy_school_sys.zip" into your XAMPP htdocs folder:
+       Windows: C:\xampp\htdocs\
+       Mac:     /Applications/XAMPP/htdocs/
+   - Extract the ZIP into a folder named: easy_school_sys
+     So the folder path becomes: C:\xampp\htdocs\easy_school_sys\
+     (Make sure index.html and install.php are directly inside easy_school_sys\)
+
+3. Run Automatic Database Installer:
+   - Open your browser and visit:
+       http://localhost/easy_school_sys/install.php
+   - Default XAMPP values are already prefilled:
+       * Database Host:     localhost
+       * Port:              3306
+       * Database Name:     easy_school_db (auto-created)
+       * MySQL Username:    root
+       * MySQL Password:    (leave blank)
+   - Enter your desired Site Owner Username, Email & Password (min 6 chars).
+   - Click "ডাটাবেজ কানেক্ট ও ইনস্টল করুন".
+
+4. Open the Application:
+   - Visit: http://localhost/easy_school_sys/
+   - Log in with the Site Owner username and password you just created.
+   - All changes (settings, courses, students, fees, attendance, results)
+     will now persist permanently in XAMPP MySQL across all browsers.

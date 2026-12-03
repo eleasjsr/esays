@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="crestGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#047857" />
+      <stop offset="100%" stop-color="#065f46" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000000" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Outer Ring with Gold Border -->
+  <circle cx="100" cy="100" r="95" fill="url(#crestGrad)" stroke="url(#goldGrad)" stroke-width="6" filter="url(#shadow)"/>
+  <circle cx="100" cy="100" r="85" fill="none" stroke="#fef08a" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+  <!-- Computer Monitor -->
+  <rect x="52" y="52" width="96" height="66" rx="6" fill="#1e293b" stroke="url(#goldGrad)" stroke-width="3"/>
+  <rect x="58" y="58" width="84" height="54" rx="3" fill="#0284c7"/>
+  
+  <!-- Terminal Code Graphic on Screen -->
+  <path d="M66 70 L76 77 L66 84" fill="none" stroke="#a7f3d0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="82" y1="84" x2="102" y2="84" stroke="#fef08a" stroke-width="3" stroke-linecap="round"/>
+  <line x1="66" y1="96" x2="130" y2="96" stroke="#93c5fd" stroke-width="2"/>
+  <line x1="66" y1="102" x2="115" y2="102" stroke="#93c5fd" stroke-width="2"/>
+
+  <!-- Stand & Base -->
+  <path d="M92 118 L88 132 L112 132 L108 118 Z" fill="#94a3b8"/>
+  <rect x="74" y="132" width="52" height="7" rx="3" fill="url(#goldGrad)"/>
+
+  <!-- Open Book under monitor -->
+  <path d="M100 138 C88 133 65 133 52 138 L52 154 C65 149 88 149 100 154 C112 149 135 149 148 154 L148 138 C135 133 112 133 100 138 Z" fill="#ffffff" stroke="url(#goldGrad)" stroke-width="2"/>
+  <line x1="100" y1="138" x2="100" y2="154" stroke="#047857" stroke-width="2"/>
+
+  <!-- Laurel Leaves (Left and Right) -->
+  <path d="M30 100 C30 140 60 170 100 174 C140 170 170 140 170 100" fill="none" stroke="url(#goldGrad)" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Star accents -->
+  <polygon points="100,26 103,33 110,33 104,38 106,45 100,41 94,45 96,38 90,33 97,33" fill="#fbbf24"/>
+
+  <!-- Easy School Sys Brand Text -->
+  <text x="100" y="48" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="10.5" font-weight="900" letter-spacing="1.5">EASY SCHOOL SYS</text>
+  <text x="100" y="188" text-anchor="middle" fill="#fef08a" font-family="sans-serif" font-size="8.5" font-weight="bold" letter-spacing="1.2">MANAGEMENT SYSTEM</text>
+</svg>
